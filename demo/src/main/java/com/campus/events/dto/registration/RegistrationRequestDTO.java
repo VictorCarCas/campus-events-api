@@ -1,4 +1,8 @@
 package com.campus.events.dto.registration;
 
-public record RegistrationRequestDTO() {
-}
+import jakarta.validation.constraints.NotNull;
+
+public record RegistrationRequestDTO(
+        @NotNull(message = "L'ID del participant és obligatori")
+        Long participantId
+) {}
